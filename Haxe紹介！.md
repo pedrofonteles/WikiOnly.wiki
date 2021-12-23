@@ -15,8 +15,11 @@
 ### 他の言語は？
 Haxe（ヘックス、発音記号は /heks/）はオープンソースの高級プログラミング言語、もしくはそのコンパイラである。
 
-言語にはいろいろあります。C、C++みたいにコンパイラー対象でPlatformを変えれる奴は一般的です。Javaみたいな言語は、Virtual Machineの上で走って、一回しかコンパイルしなくっていい。
-Virtual Machine実態は色々なPlatformに向けてコンパイルされているはずだから成り立つものである。Javascriptみたいに、BrowserはJavascript engineを持っていて実行する言語もいる。
+言語にはいろいろあります。C、C++みたいにコンパイラー対象でPlatformを変えれる奴は一般的です。J
+
+avaみたいな言語は、Virtual Machineの上で走って、一回しかコンパイルしなくっていい。Virtual Machine実態は色々なPlatformに向けてコンパイルされているはずだから成り立つものである。
+
+Javascriptみたいに、BrowserはJavascript engineを持っていて実行する言語もいる。
 
 C#を見ると、Monoというものを通して、色々なPlatformに出るようになっている。Unityはそれを使って、Platformが多いエンジーンを作りました。今はIL2CPPという技術もあって、Virtual Machineの色々な問題を回避している。
 
