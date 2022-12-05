@@ -7,8 +7,7 @@
 
 ## Phaser / Unity era
 
-<img width="686" alt="image" src="https://user-images.githubusercontent.com/81939707/205567642-180615d0-5355-4e51-b412-32b4a295ec29.png">
-
+<img width="547" alt="image" src="https://user-images.githubusercontent.com/81939707/205568218-c25187ef-385d-4ffa-900c-08a4b9e92727.png">
 
 ##　将来編
 ### レンダリングコードを書き直す
