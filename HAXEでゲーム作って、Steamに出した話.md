@@ -106,6 +106,13 @@ https://drive.google.com/file/d/1uzcamHv0kr1MIC3Tst9BjH9j5TY8GLcM/view?usp=share
 ### ロカライズシステム
 
 システムは作りましたが、テキストが多いので、ロカライズを依頼するかどうかなのは現在迷い中。
+想定の言語は
+
+- 日本語
+- 中国語
+- ドイツ語
+- ポルトガル語
+
 
 ### ３Dゲームは。。。？
 
