@@ -62,9 +62,35 @@ SteamにEarly Accessで出した頃はこうでした：
 現在はこうなってます:
 ![image](https://user-images.githubusercontent.com/81939707/205577344-3ec48efa-d61b-4ca5-ada7-60c8727f9dfa.png)
 
-
 ##　将来編
 ### レンダリングコードを書き直す
+
+現在のレンダリングは、
+```
+https://docs.unity3d.com/ScriptReference/Graphics.DrawTexture.html
+```
+を使ってます。ゲームオブジェクトを作成せずにレンダリングしてます。いいところとして、Textureの一部だけ表示ができて、マスクとか、スクロールマスクは使えます。自分のゲームではスクロールUIが多いので、活躍してます。
+
+こちらはコストが大きいです
+- DrawTextureを呼ぶたびにDraw Callが発生します。Batchingはできない
+　- 画面によってそのせいでFPSが落ちます（古いi5）
+  - ゲーム中に３００Spriteを出すときは40FPSぐらい　
+  - ８００Spriteだともっと落ちます
+- URPとHDRPは使えない
+
+最近はCanvasで[RectMask2D](https://docs.unity3d.com/2018.4/Documentation/ScriptReference/UI.RectMask2D.html)を使ってレンダリングしてみました。
+Batchingできるかなと思ったら、Batchingできないです。RectMask2DはBatchingを許さないみたいです。また８００ドローコールで死にます。
+
+現在は[drawMesh](https://docs.unity3d.com/ScriptReference/Graphics.DrawMeshInstancedIndirect.html)を調べてます。パーフォンマンスはすごいです。
+
+研究中の動画、１００００スプライトが動いてます
+https://drive.google.com/file/d/1uzcamHv0kr1MIC3Tst9BjH9j5TY8GLcM/view?usp=share_link
+
+自分はECS使いたくないからこれしかできないですが、ECSを使えばもっとできるらしいです。他の人は[こういう感じ](https://forum.unity.com/threads/1-0-3-nsprites-sprite-rendering-package.1367463/)です。
+![image](https://user-images.githubusercontent.com/81939707/205582443-bf362da1-6d4b-4f1a-a634-7116252317de.png)
+
+
+
 ### 音もないぞ
 ### ロカライズシステム
 ### ３Dゲームは。。。？
