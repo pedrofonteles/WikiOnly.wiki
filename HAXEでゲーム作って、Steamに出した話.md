@@ -113,3 +113,7 @@ https://drive.google.com/file/d/1uzcamHv0kr1MIC3Tst9BjH9j5TY8GLcM/view?usp=share
 ただし、ブラウザーにもゲームを動かすかどうかなのは現在迷い中。
 ブラウザーで動かすなら、Phaserではなく、[Three.js](https://threejs.org/)を使うと思います。
 でもUnityだけの方が良さそう。。。わかりません。。。　Dragon　Quest XIみたいに、ブラウザーは２D、Steamとかは３D＋２D、もありかなと思いました。
+
+### Switchいつ？
+
+近いうちに任天堂に声かけたいなーーーーーーーーーーーーー
