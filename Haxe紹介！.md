@@ -53,6 +53,8 @@ PC, HTML5, Iphone, Android, PS4, XBOX, and Switch.
 
 多くの有名なゲームがヒープで作られています： https://heaps.io/about.html  **Dead Cells** というIndie Hitも含めます！
 
+<img width="547" alt="image" src="https://user-images.githubusercontent.com/81939707/205568052-cc4dcf4b-3b44-490d-aa93-89cac6bdf813.png">
+
 ![image](https://cdn2.unrealengine.com/egs-deadcells-motiontwin-s1-2560x1440-312502186.jpg)
 
 ### KHA
