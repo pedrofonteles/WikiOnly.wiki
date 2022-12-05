@@ -23,21 +23,45 @@ Haxe UIはKHAでも使えるはずなので、頑張ってみましょう。
 ただ。。。その頃には「もっとSteamでゲームを出す経験が欲しいな」と思いました。
 なので、Steamのページを作りました（バイバイ１万円）。発売するためではなく（どうせたいした発売しないだろう）、学習するためです。
 
-## KHA era
+## KHA era　（３週間ぐらい）
 Steamのページを作ってから、「パソコンのビルドどうする？」と思いました。ウェッブページを[Electron](https://www.electronjs.org/)でパソコンに出すことはできます。
 ただ、ElectronはNintendo Switch、Playstationには対応しないので、最終的な解決にはならない。
 
-なので、KHAの力を召喚しました。KHAはすごい。どこでも走る！
+なので、KHAの力を召喚しました。KHAはすごい。どこでも動く神業！
 https://github.com/Kode/Kha
 
-しましたはずだが。。。
+とういうはずでした。。。
 
 
-だが、KHAを作ってる人は一人しかいないらしい。使ってる人も少ない。セットアップやろうとしたら、いろいろ壊れてて。。。
+だが、KHAを作ってる人は一人しかいないらしい。使ってる人も少ない。セットアップやろうとしたら、いろいろ壊れてて。。。まー、でもうまくいきました。かな。。。？　HaxeUIには成功しなかったですが、シンプルなアップリケーションには成功しました。でも今のゲームをKHAに出すのは、めちゃくちゃ大変。しかも、HAXE UIをブラウザーで動かせるよりコンパイル時間が長い。嫌だな。。。どうしよう。
 
-## Phaser / Unity era
+やっぱやめましょう。ストレスしかないのだろう、KHAを使うのは。どうしよう。。。
+
+ー　Web Browserで素早く動かしたい
+ー　PC・Switch・Playstationで発売したい
+
+という二つの願いをどう叶えればいいだろう？
+別々で叶えた方がいいと思いました。
+まずはJavascriptのゲームエンジンを調べました。調べた結果：JavascriptはPhaserにしました。
+
+「PC・Switch・Playstation」は、Unityかな。
+
+そして新しい時代が生まれました。
+
+## Phaser / Unity era　(2022/01~現在)
+
+２・３ヶ月ぐらいで前の状態のゲームをなんとなくPhaserとUnityで動かすことはできました。
+以外と自分が最初に考えたレンダリングの構造で全部なんとなくうまくいきました。
 
 <img width="547" alt="image" src="https://user-images.githubusercontent.com/81939707/205568218-c25187ef-385d-4ffa-900c-08a4b9e92727.png">
+
+またプレイヤーにゲームを遊ばせて、ゲームの完成度を上がっていきました。
+SteamにEarly Accessで出した頃はこうでした：
+<img width="1422" alt="image" src="https://user-images.githubusercontent.com/81939707/205577174-cc4c2630-3942-4fcf-854e-6357356672a8.png">
+
+現在はこうなってます:
+![image](https://user-images.githubusercontent.com/81939707/205577344-3ec48efa-d61b-4ca5-ada7-60c8727f9dfa.png)
+
 
 ##　将来編
 ### レンダリングコードを書き直す
